@@ -19,6 +19,7 @@ Java implementations from my Data Structures and Algorithms course labs.
 | 03-space-complexity | Array reverse (in place and new array), double all values | O(1) and O(n) space |
 | 04-dynamic-array | ArrayList basics, manual grow and shrink of an array | O(1) amortized add, O(n) resize |
 | 05-linked-list | Insert at start, end and index, display | O(1) to O(n) |
+| 06-circular-linked-list | Add/delete at start and end, insert after value, delete by value, search, count, display, menu driven program | O(1) to O(n) |
 
 Each folder has its own README with details.
 
