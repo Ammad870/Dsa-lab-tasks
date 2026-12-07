@@ -9,6 +9,7 @@ Java implementations from my Data Structures and Algorithms course labs.
 - Space complexity (in-place vs extra array)
 - Dynamic arrays (ArrayList, grow and shrink)
 - Singly linked list
+- Circular-linked-list
 
 ## Contents
 
